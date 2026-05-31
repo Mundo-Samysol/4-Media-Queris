@@ -1,0 +1,79 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+body {
+    padding: 30px;
+    font-family: arial, sans-serif;
+    background-color: rgb(197, 230, 247);
+    text-align: center;
+    
+}
+
+.texto {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: 20px;
+    color: rgb(4, 4, 75);
+}
+
+.contenedor{
+    display: flex;
+    justify-content: center;
+    gap: 20px; /*es para poner una medida que indica la separacion que queremos entre cada elemnto, necesita flex*/
+    
+}
+
+.caja {
+    background-color: blue;
+    color: white;
+    padding: 40px;
+    font-size: 20px;
+    border-radius: 20px; /*bordes redondeados*/
+}
+
+/*Medidas
+celular hasta 480px
+tablet hasta 768px
+laptop hasta 1024px
+desktop mas de 1200px (1280px)
+destop hd mas de 1900px (1920px)*/
+
+@media (max-width:1024px) {
+    body{
+        background-color: pink;
+    }
+    .caja{
+        background-color: palevioletred;
+    }
+}
+
+@media (max-width:768px) {
+
+    body{
+        background-color: blanchedalmond;
+    }
+    .caja{
+        background-color: green;
+    }
+}
+
+@media (max-width:480px) {
+
+    body{
+        background-color: rgb(238, 238, 120);
+    }
+
+    .contenedor{
+        align-items: center;
+        flex-direction: column;
+        /*flex-wrap cumple la funcion del alt+z, mueve el contenido para q se vea manteniendo las propiedades. flex-direction colum en columna*/
+        /*en el navegador se puede elegir como se ve desde distintos dispositivos*/
+    }
+    .caja {
+        background-color: rgb(232, 177, 73);
+        width: 80%;
+    }
+}
